@@ -8,5 +8,8 @@
 5. Pengelola melihat laporan penjualan harian, menyaring laporan berdasarkan tanggal, serta sistem memberi pesan jelas saat koneksi terputus.
 
 ## Fitur Di Luar Lingkup (Rilis Pertama)
-1. Integrasi gateway pembayaran otomatis (QRIS/e-wallet otomatis terverifikasi) dan fitur *split bill*.
+1. Integrasi gateway pembayaran digital otomatis (QRIS/e-wallet otomatis terverifikasi) dan fitur *split bill*.
 2. Rekomendasi menu berbasis AI, ulasan/rating pembeli, serta sistem loyalitas poin lintas kampus.
+
+## Alasan Pengecualian Fitur Di Luar Lingkup
+* Integrasi gateway pembayaran digital otomatis dikecualikan pada rilis pertama karena membutuhkan kerja sama merchant, verifikasi sistem pembayaran pihak ketiga, serta pengujian keamanan transaksi yang melampaui cakupan rilis awal; sebagai penggantinya, kasir mencatat metode pembayaran yang digunakan pengguna.
